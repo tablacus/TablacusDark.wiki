@@ -1,6 +1,6 @@
 # 非公開API
 
-非公開APIは数値でGetProcAddressします。
+非公開APIは名前が無い場合が多いのでその時は数値でGetProcAddressします。
 
 ## ShouldAppsUseDarkMode @uxtheme.dll,132
 
@@ -21,7 +21,7 @@ SetWindowTheme(hwnd, L"darkmode_explorer", NULL);
 ```
 と同じ感じになる（SysListView32だけ例外あり）
 
-## PreferredAppMode 
+## SetPreferredAppMode @uxtheme.dll,135
 
 そのアプリがダークモードか否かを設定。
 とりあえず、これを設定するだけでメニューはダークモードになる。（カスタムドローしている場合は除く）
@@ -36,6 +36,21 @@ APPMODE_FORCELIGHT = 3,
 
 だから、ライトモードは APPMODE_DEFAULT 、ダークモードは APPMODE_ALLOWDARK にするのがお勧め。
 
+## RefreshImmersiveColorPolicyState @uxtheme.dll,104
+
+ダークモード切替後に呼ぶと良いようだ。
+
+## IsDarkModeAllowedForWindow @uxtheme.dll,137
+
+ウインドウがダークモードかどうか調べる。SetPreferredAppMode もダークモードになってないと取得できなかった。
+
+## SetWindowCompositionAttribute @user32.dll,"SetWindowCompositionAttribute"
+## DwmSetWindowAttribute @dwmapi.dll,"DwmSetWindowAttribute"
+
+タイトルバーをダークモード化するのに使う。途中で仕様が変わったので SetWindowCompositionAttribute が使えたら SetWindowCompositionAttribute
+使えなかったら DwmSetWindowAttribute を使う
+
+----
 
 ```C++
 #ifndef PreferredAppMode
