@@ -31,4 +31,32 @@ typedef void (WINAPI* LPFNRefreshImmersiveColorPolicyState)();
 typedef bool (WINAPI* LPFNIsDarkModeAllowedForWindow)(HWND hwnd);
 typedef BOOL(WINAPI* LPFNSetWindowCompositionAttribute)(HWND hWnd, WINCOMPATTRDATA*);
 typedef HRESULT (STDAPICALLTYPE * LPFNDwmSetWindowAttribute)(HWND hwnd, DWORD dwAttribute, LPCVOID pvAttribute, DWORD   cbAttribute);
+
+LPFNSetPreferredAppMode _SetPreferredAppMode = NULL;
+LPFNAllowDarkModeForWindow _AllowDarkModeForWindow = NULL;
+LPFNShouldAppsUseDarkMode _ShouldAppsUseDarkMode = NULL;
+LPFNRefreshImmersiveColorPolicyState _RefreshImmersiveColorPolicyState = NULL;
+LPFNIsDarkModeAllowedForWindow _IsDarkModeAllowedForWindow = NULL;
+LPFNSetWindowCompositionAttribute _SetWindowCompositionAttribute = NULL;
+LPFNDwmSetWindowAttribute _DwmSetWindowAttribute = NULL;
+
+		if (hDll = LoadLibraryA("uxtheme.dll")) {
+			*(FARPROC *)&_ShouldAppsUseDarkMode = GetProcAddress(hDll, MAKEINTRESOURCEA(132));
+			*(FARPROC *)&_AllowDarkModeForWindow = GetProcAddress(hDll, MAKEINTRESOURCEA(133));
+			*(FARPROC *)&_SetPreferredAppMode = GetProcAddress(hDll, MAKEINTRESOURCEA(135));
+			*(FARPROC *)&_RefreshImmersiveColorPolicyState = GetProcAddress(hDll, MAKEINTRESOURCEA(104));
+			*(FARPROC *)&_IsDarkModeAllowedForWindow = GetProcAddress(hDll, MAKEINTRESOURCEA(137));
+			FreeLibrary(hDll);
+		}
+		if (hDll = LoadLibraryA("user32.dll")) {
+			*(FARPROC *)&_SetWindowCompositionAttribute = GetProcAddress(hDll, "SetWindowCompositionAttribute");
+			FreeLibrary(hDll);
+		}
+		if (!_SetWindowCompositionAttribute) {
+			if (hDll = LoadLibraryA("dwmapi.dll")) {
+				*(FARPROC *)&_DwmSetWindowAttribute = GetProcAddress(hDll, "DwmSetWindowAttribute");
+				FreeLibrary(hDll);
+			}
+		}
+
 ```
