@@ -21,8 +21,21 @@ SetWindowTheme(hwnd, L"darkmode_explorer", NULL);
 ```
 と同じ感じになる（SysListView32だけ例外あり）
 
-
 ## PreferredAppMode 
+
+そのアプリがダークモードか否かを設定。
+とりあえず、これを設定するだけでメニューはダークモードになる。（カスタムドローしている場合は除く）
+
+```C++
+APPMODE_DEFAULT = 0,
+APPMODE_ALLOWDARK = 1,
+APPMODE_FORCEDARK = 2,
+APPMODE_FORCELIGHT = 3,
+```
+今は APPMODE_FORCEDARK や APPMODE_FORCELIGHT を一度使うとずーとダークモード、ライトモードになり、ライトモード/ダークモードの切り替えができなくなる。
+
+だから、ライトモードは APPMODE_DEFAULT 、ダークモードは APPMODE_ALLOWDARK にするのがお勧め。
+
 
 ```C++
 #ifndef PreferredAppMode
