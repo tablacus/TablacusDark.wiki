@@ -1,8 +1,28 @@
 # 非公開API
 
+非公開APIは数値でGetProcAddressします。
+
+## ShouldAppsUseDarkMode @uxtheme.dll,132
+
+アプリがダークモードが有効か調べる。
+
+※ハイコントラストの場合はダークモード関係ないのでハイコントラストのテーマかも調べましょう。
+
+## AllowDarkModeForWindow @uxtheme.dll,133
+
+ウインドウやコントロールにダークモードを設定する。
+TRUEをセットすると
+```C++
+SetWindowTheme(hwnd, L"explorer", NULL);
+```
+が
+```C++
+SetWindowTheme(hwnd, L"darkmode_explorer", NULL);
+```
+と同じ感じになる（SysListView32だけ例外あり）
 
 
-
+## PreferredAppMode 
 
 ```C++
 #ifndef PreferredAppMode
