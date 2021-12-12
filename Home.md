@@ -2,5 +2,5 @@
 
 私が行っているダークモードの対応方法です。試行錯誤しなからやっているので間違っている部分があるかも
 
-* [非公開API](https://github.com/tablacus/TablacusDark/wiki/api)
+* [ダークモード関連の非公開API](https://github.com/tablacus/TablacusDark/wiki/api)
 * [Window 全体のダークモード対応](https://github.com/tablacus/TablacusDark/wiki/window)
