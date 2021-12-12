@@ -11,3 +11,4 @@
 * [SysTreeView32(ツリービュー)のダークモード化](https://github.com/tablacus/TablacusDark/wiki/treeview)
 * [SysListView32(リストビュー)のダークモード化](https://github.com/tablacus/TablacusDark/wiki/listview)
 * [SysTabControl32(タブコントロール)のダークモード化](https://github.com/tablacus/TablacusDark/wiki/tabcontrol)
+* [msctls_statusbar32(ステータスバー)のダークモード化](https://github.com/tablacus/TablacusDark/wiki/statusbar)
