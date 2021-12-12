@@ -9,3 +9,4 @@
 * [EDIT (入力ボックス)のダークモード対応](https://github.com/tablacus/TablacusDark/wiki/edit)
 * [COMBOBOX(コンボボックス、リストボックス？)のダークモード化](https://github.com/tablacus/TablacusDark/wiki/combobox)
 * [SysTreeView32(ツリービュー)のダークモード化](https://github.com/tablacus/TablacusDark/wiki/treeview)
+* [SysTabControl32(タブコントロール)のダークモード化](https://github.com/tablacus/TablacusDark/wiki/tabcontrol)
