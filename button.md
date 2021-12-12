@@ -1,0 +1,26 @@
+# BUTTON のダークモード対応
+
+## 通常のボタンとデフォルトのボタン
+
+![image](https://user-images.githubusercontent.com/5156977/145698021-6a0ee267-414e-4852-b362-162903804351.png)
+
+通常のボタンとデフォルトのボタンは標準のダークテーマを持っているので、SetWindowTheme で設定します。
+
+```C++
+::SetWindowTheme(hwnd1, g_bDarkMode ? L"darkmode_explorer" : L"explorer", NULL);
+```
+※g_bDarkMode にはダークモードの際にTRUEが格納されています。
+
+![image](https://user-images.githubusercontent.com/5156977/145698455-81a19425-ca11-42b8-8f79-f857842412c2.png)
+
+ボタンの枠が太いのを直すには WM_CTLCOLORBTN を [STATIC](https://github.com/tablacus/TablacusDark/wiki/static)と同じ様に処理します。
+
+```C++
+case WM_CTLCOLORBTN:
+case WM_CTLCOLORSTATIC:
+	SetTextColor((HDC)wParam, TECL_DARKTEXT);
+	SetBkColor((HDC)wParam, TECL_DARKBG);
+	return (LRESULT)g_hbrDarkBackground;
+```
+
+![image](https://user-images.githubusercontent.com/5156977/145698508-fb5f0887-0839-4d66-ac2b-622cea8538c0.png)
