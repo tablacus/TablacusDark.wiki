@@ -4,3 +4,4 @@
 
 * [ダークモード関連の非公開API](https://github.com/tablacus/TablacusDark/wiki/api)
 * [Window 全体のダークモード対応](https://github.com/tablacus/TablacusDark/wiki/window)
+* [STATIC のダークモード対応](https://github.com/tablacus/TablacusDark/wiki/static)
