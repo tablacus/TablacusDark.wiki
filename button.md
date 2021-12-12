@@ -51,6 +51,7 @@ case WM_CTLCOLORSTATIC:
 
 テーマを効かなくする
 
+テーマを効かなくすると STATIC と同じ処理で文字の色を変えることができるようになります。
 ```C++
 ::SetWindowTheme(hwnd1, L"", L"");
 ```
