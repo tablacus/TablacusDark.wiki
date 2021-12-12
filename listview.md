@@ -49,3 +49,61 @@ case WM_NOTIFY:
 ※`DefSubclassProc(hwnd, LVM_SETSELECTEDCOLUMN, -1, 0);`はソートカラムが強調されて白くなるのを抑制するために入れている。
 
 ![image](https://user-images.githubusercontent.com/5156977/145703835-40dd8adf-db13-415f-9c42-42104b8cad8f.png)
+
+グループの部分やスクロールバーをダークモードに対応させる方法
+
+## 1. darkmode_itemsviewを使う
+```js
+SetWindowTheme(hwnd,  L"darkmode_itemsview", NULL);
+```
+![itemsview](https://user-images.githubusercontent.com/5156977/144851671-06850cdb-e9ac-4a72-b7ad-f2dce56cc9ea.png)
+
+◎選択はグレーで良い感じ。（プログラム名の所のグレーはマウスホーバー）
+◎グループがちゃんと読める
+△スクロールバーがライトモード
+
+スクロールバー以外は理想的
+
+## 2. dakemode_explorer を使う
+```js
+SetWindowTheme(hwnd,  L"darkmode_itemsview", NULL);
+
+```
+![darkmode_explorer](https://user-images.githubusercontent.com/5156977/144852225-2dfe3294-014e-4ba9-85c2-42ac2c088fee.png)
+
+〇選択の部分がクラシックスタイル（一行選択じゃない場合は長さが異なる・マウスホーバーなし）
+△グループが青で読みにくい
+◎スクロールバーがダークモード
+
+グループ使わなければアリ
+
+## 3. AllowDarkModeForWindow してから explorer を使う
+```js
+_AllowDarkModeForWindow(hwnd1, TRUE);
+SetWindowTheme(hwnd, L"explorer", NULL);
+```
+![allow_explorer](https://user-images.githubusercontent.com/5156977/144852902-2ef98787-56c9-456f-a709-139f42577a5e.png)
+
+△選択がちょっと見にくい
+△グループが青で読みにくい
+◎スクロールバーがダークモード
+
+もうちょい
+
+## 4. Tablacus Explorer方式
+3.にカスタムドローでグループを調整し、CDDS_ITEMPREPAINT で 背景をFillRectする
+3の方法は選択部分が半透明で描画されるので背景色を先に変えると影響されます。
+
+![tablacus](https://user-images.githubusercontent.com/5156977/144852732-a6542046-6219-4afb-837b-ed4876428862.png)
+
+〇選択もそこそこ
+◎グループがちゃんと読める
+◎スクロールバーがダークモード
+
+## 5. IAT Hook で 1.のdarkmode_itemsviewのスクロールバーをダークモードに
+
+こちらのページで行っている方法。
+
+https://github.com/ysc3839/win32-darkmode
+
+見た目はすごい良い感じだけど、IAT Hookはちょっと敷居が高い
