@@ -1,4 +1,4 @@
-# SysTabControl32(タブコントロール)のダークモード化
+# SysTabControl32(タブコントロール)のダークモード対応
 
 ![image](https://user-images.githubusercontent.com/5156977/143684155-16fb130c-f0cc-4717-b190-d81f73e26a11.png)
 
