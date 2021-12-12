@@ -13,3 +13,5 @@
 * [SysTabControl32(タブコントロール)のダークモード対応](https://github.com/tablacus/TablacusDark/wiki/tabcontrol)
 * [msctls_statusbar32(ステータスバー)のダークモード対応](https://github.com/tablacus/TablacusDark/wiki/statusbar)
 * [ライトモード・ダークモード切り替え時の処理](https://github.com/tablacus/TablacusDark/wiki/switch)
+
+タブコントロールとステータスバーは自前で描画という形になっているので、自作のアプリならばタブやステータスバーは対応しているコントロールに置き換えちゃうのも良さそうな気がします。
