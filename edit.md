@@ -31,4 +31,5 @@ if (GetWindowLong(hwnd1, GWL_STYLE) & ES_MULTILINE) {
 
 ![image](https://user-images.githubusercontent.com/5156977/145700792-5f12beed-4f5a-493b-9064-2b8bf6e67440.png)
 
+複数行の場合、`darkmode_explorer`にする理由は`darkmode_cfd`だとスクロールバーがダークモードに対応していないからです。
 
