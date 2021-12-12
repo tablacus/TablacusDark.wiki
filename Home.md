@@ -12,3 +12,4 @@
 * [SysListView32(リストビュー)のダークモード対応](https://github.com/tablacus/TablacusDark/wiki/listview)
 * [SysTabControl32(タブコントロール)のダークモード対応](https://github.com/tablacus/TablacusDark/wiki/tabcontrol)
 * [msctls_statusbar32(ステータスバー)のダークモード対応](https://github.com/tablacus/TablacusDark/wiki/statusbar)
+* [ライトモード・ダークモード切り替え時の処理](https://github.com/tablacus/TablacusDark/wiki/switch)
