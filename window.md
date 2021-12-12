@@ -27,6 +27,8 @@ g_hbrDarkBackground = CreateSolidBrush(TECL_DARKBG);
 
 MessageBoxダイアログ、SHRunDialog の場合、ボタンの周りなどグレーのバーができます。これを排除するには WM_PAINT を使います。
 
+ダイアログをダーク化しない場合は対応しない方が良いです。
+
 ```C++
 CHAR pszClassA[MAX_CLASS_NAME];
 
