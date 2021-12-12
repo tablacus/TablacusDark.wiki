@@ -1,4 +1,4 @@
-# SysTreeView32(ツリービュー)のダークモード化
+# SysTreeView32(ツリービュー)のダークモード対応
 
 ![image](https://user-images.githubusercontent.com/5156977/145702705-0fa7ee37-66fc-4ed8-8eff-11b0b0497df6.png)
 
