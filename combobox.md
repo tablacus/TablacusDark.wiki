@@ -1,4 +1,4 @@
-# COMBOBOX(コンボボックス、リストボックス？)のダークモード化
+# COMBOBOX(コンボボックス、リストボックス？)のダークモード対応
 
 ![image](https://user-images.githubusercontent.com/5156977/145701992-3693cbc0-722f-43a8-948e-353bdee9e666.png)
 
