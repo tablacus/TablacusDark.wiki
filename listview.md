@@ -1,4 +1,4 @@
-# SysListView32(リストビュー)のダークモード化
+# SysListView32(リストビュー)のダークモード対応
 
 ![image](https://user-images.githubusercontent.com/5156977/145703505-50a799e1-faf6-4c04-baf4-ee0fa4e96f5d.png)
 
