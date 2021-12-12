@@ -37,6 +37,14 @@ case WM_CTLCOLORSTATIC:
 
 テキストを画像化
 
+テキストをビットマップ化してボタンのウインドウスタイルをBS_BITMAPにしてビットマップ画像を送ります。
+
+ビットマップ画像はウインドウを閉じるときに解放してください。
+```C++
+::SetWindowLong(hwnd1, GWL_STYLE, (dwStyle | BS_BITMAP));
+::SendMessage(hwnd1, BM_SETIMAGE, IMAGE_BITMAP, (LPARAM)hBM); 
+```
+
 ![image](https://user-images.githubusercontent.com/5156977/145700443-7a554b8c-30bf-4c27-a126-6719b9c1c9a1.png)
 
 ### 対策方法2
