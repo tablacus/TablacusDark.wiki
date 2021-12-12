@@ -6,3 +6,4 @@
 * [Window 全体のダークモード対応](https://github.com/tablacus/TablacusDark/wiki/window)
 * [STATIC (テキスト、画像等)のダークモード対応](https://github.com/tablacus/TablacusDark/wiki/static)
 * [BUTTON (ボタン、チェックボックス、グループボックス等)のダークモード対応](https://github.com/tablacus/TablacusDark/wiki/button)
+* [EDIT (編集)のダークモード対応](https://github.com/tablacus/TablacusDark/wiki/edit)
