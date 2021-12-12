@@ -24,3 +24,35 @@ case WM_CTLCOLORSTATIC:
 ```
 
 ![image](https://user-images.githubusercontent.com/5156977/145698508-fb5f0887-0839-4d66-ac2b-622cea8538c0.png)
+
+## チェックボックス、グループボックス等
+
+チェックボックス、グループボックス等は標準のダークテーマを持っていないので文字が黒くなって非常に見にくくなります。
+
+`BS_DEFPUSHBUTTON` < **見にくくなるチェックボックス等** < `BS_OWNERDRAW`
+
+![image](https://user-images.githubusercontent.com/5156977/145700360-db58efba-1a89-4151-baf6-5d80edb4c36f.png)
+
+### 対策方法1
+
+テキストを画像化
+
+![image](https://user-images.githubusercontent.com/5156977/145700443-7a554b8c-30bf-4c27-a126-6719b9c1c9a1.png)
+
+### 対策方法2
+
+テーマを効かなくする
+
+```C++
+::SetWindowTheme(hwnd1, L"", L"");
+```
+
+![image](https://user-images.githubusercontent.com/5156977/145700532-493443a6-540d-428e-a5cb-0b578de81cda.png)
+
+### 対策方法3
+
+サブクラス化して自前で実装
+
+以上３つの方法があります。
+
+
