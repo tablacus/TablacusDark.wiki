@@ -17,3 +17,5 @@ case WM_CTLCOLORSTATIC:
 ```
 
 ![image](https://user-images.githubusercontent.com/5156977/145698021-6a0ee267-414e-4852-b362-162903804351.png)
+
+文字色を SetTextColor、背景色を SetBkColor で指定し、背景色のブラシを返します。
