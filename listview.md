@@ -58,9 +58,9 @@ SetWindowTheme(hwnd,  L"darkmode_itemsview", NULL);
 ```
 ![itemsview](https://user-images.githubusercontent.com/5156977/144851671-06850cdb-e9ac-4a72-b7ad-f2dce56cc9ea.png)
 
-◎選択はグレーで良い感じ。（プログラム名の所のグレーはマウスホーバー）
-◎グループがちゃんと読める
-△スクロールバーがライトモード
+* ◎選択はグレーで良い感じ。（プログラム名の所のグレーはマウスホーバー）
+* ◎グループがちゃんと読める
+* △スクロールバーがライトモード
 
 スクロールバー以外は理想的
 
@@ -71,9 +71,9 @@ SetWindowTheme(hwnd,  L"darkmode_itemsview", NULL);
 ```
 ![darkmode_explorer](https://user-images.githubusercontent.com/5156977/144852225-2dfe3294-014e-4ba9-85c2-42ac2c088fee.png)
 
-〇選択の部分がクラシックスタイル（一行選択じゃない場合は長さが異なる・マウスホーバーなし）
-△グループが青で読みにくい
-◎スクロールバーがダークモード
+* 〇選択の部分がクラシックスタイル（一行選択じゃない場合は長さが異なる・マウスホーバーなし）
+* △グループが青で読みにくい
+* ◎スクロールバーがダークモード
 
 グループ使わなければアリ
 
@@ -84,9 +84,9 @@ SetWindowTheme(hwnd, L"explorer", NULL);
 ```
 ![allow_explorer](https://user-images.githubusercontent.com/5156977/144852902-2ef98787-56c9-456f-a709-139f42577a5e.png)
 
-△選択がちょっと見にくい
-△グループが青で読みにくい
-◎スクロールバーがダークモード
+* △選択がちょっと見にくい
+* △グループが青で読みにくい
+* ◎スクロールバーがダークモード
 
 もうちょい
 
@@ -96,9 +96,9 @@ SetWindowTheme(hwnd, L"explorer", NULL);
 
 ![tablacus](https://user-images.githubusercontent.com/5156977/144852732-a6542046-6219-4afb-837b-ed4876428862.png)
 
-〇選択もそこそこ
-◎グループがちゃんと読める
-◎スクロールバーがダークモード
+* 〇選択もそこそこ
+* ◎グループがちゃんと読める
+* ◎スクロールバーがダークモード
 
 ## 5. IAT Hook で 1.のdarkmode_itemsviewのスクロールバーをダークモードに
 
