@@ -1,4 +1,4 @@
-EDIT (編集)のダークモード対応
+EDIT (入力ボックス)のダークモード対応
 
 ![image](https://user-images.githubusercontent.com/5156977/145700857-e1683179-b250-4f6a-97c3-369c8b3fd824.png)
 
